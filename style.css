@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: white;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.game-container {
+    display: flex;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+canvas {
+    background-color: #111;
+    border: 3px solid #00ffff;
+    border-radius: 10px 0 0 10px;
+}
+
+.details {
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.6);
+    border-radius: 0 10px 10px 0;
+}
+
+button {
+    border-radius: 25px;
+    width: 8em;
+    height: 3em;
+    font-size: 18px;
+    border: 2px solid #00ffff;
+    background: transparent;
+    color: white;
+    margin: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #8e2de2, #4a00e0);
+    color: white;
+    box-shadow: 0px 8px 15px rgba(138,43,226,0.6);
+}
+
+button:active {
+    background: linear-gradient(45deg, #4a00e0, #8e2de2);
+    color: white;
+}
